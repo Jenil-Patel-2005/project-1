@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.font{
+  font-family: Arial, sans-serif;
+}
+
+
+.p-relative {
+  position: relative;
+}
+.m-10-0 {
+  margin: 10px 0;
+}
+.m-10-0-5 {
+  margin: 10px 0 5px;
+}
+.p-12 {
+  padding: 12px;
+}
+.p-14 {
+  padding: 14px;
+}
+.p-20 {
+  padding: 20px;
+}
+.b-black {
+  background: black;
+}
+.b-white{
+  background: #fff;
+}
+.bg-white {
+  background-color: white;
+}
+
+.flex {
+  display: flex;
+}
+.f-direction {
+  flex-direction: column;
+}
+
+.ai-center {
+  align-items: center;
+}
+
+.fw-weight {
+  font-weight: bold;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.fs-15 {
+  font-size: 15px;
+}
+.fs-16 {
+  font-size: 16px;
+}
+
+.fs-36 {
+  font-size: 36px;
+}
+
+.t-uppercase {
+  text-transform: uppercase;
+}
+.c-white {
+  color: white;
+}
+.c-black {
+  color: black;
+}
+.color000 {
+  color: #000;
+}
+.color111 {
+  color: #111;
+}
+.color444 {
+  color: #444;
+}
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-15 {
+  margin-top: 15px;
+}
+.mt-100 {
+  margin-top: 100px;
+}
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-15 {
+  margin-bottom: 15px;
+}
+
+.j-center {
+  justify-content: center;
+}
+
+.gap-60 {
+  gap: 60px;
+}
+
+.f-wrap {
+  flex-wrap: wrap;
+}
+
+.w-400 {
+  width: 400px;
+}
+
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.border-grey {
+  border: 1px solid #444;
+}
+.b-radius-4 {
+  border-radius: 4px;
+}
+
+.p-absolute {
+  position: absolute;
+}
+.right-10 {
+  right: 10px;
+}
+.top-14 {
+  top: 14px;
+}
+.cursor {
+  cursor: pointer;
+}
+
+.b-none {
+  border: none;
+}
+.transition-03 {
+  transition: background 0.3s;
+}
+
+.b-black:hover {
+  background: #454141;
+}
+.inline-block {
+  display: inline-block;
+}
+.t-decoration {
+  text-decoration: none;
+}
+.t-decoration-ul {
+  text-decoration: underline;
+}
+
+/* ..................... */
+
+.remember {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.remember input {
+  margin-right: 10px;
+}
+
+/* ............................ */
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #444;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
